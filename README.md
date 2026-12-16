@@ -1,7 +1,7 @@
 # The Middle Square Method
 The topic of pseudorandom number generators have been really intriguing to me since i heard about their existence,  and how they have impacted the world of computing.  
 
-So, I picked one of the oldest words to study them `The Middle Square Method` . Developed by John von Neumann in the 1940s mainly used of the computers of that time.
+So, I picked one of the oldest words to study them `The Middle Square Method` . Developed by John von Neumann in the 1940s mainly used for the computers of that time.
 
 ## Source
 There is a very nice [Documentation](https://en.wikipedia.org/wiki/Middle-square_method) on Wkikpedia about its algorithm and all the math behind it.
