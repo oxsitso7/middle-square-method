@@ -4,7 +4,7 @@ The topic of pseudorandom number generators have been really intriguing to me si
 So, I picked one of the oldest words to study them `The Middle Square Method` . Developed by John von Neumann in the 1940s mainly used for the computers of that time.
 
 ## Source
-There is a very nice [Documentation](https://en.wikipedia.org/wiki/Middle-square_method) on Wkikpedia about its algorithm and all the math behind it.
+There is a very nice [Documentation](https://en.wikipedia.org/wiki/Middle-square_method) on Wikipedia about its algorithm and all the math behind it.
 
 ## Code
 In this repo, I have made a replica of its functionality in simple python code [main.py](https://github.com/oxsitso7/middle-square-method/blob/main/main.py) . And in the another file [pseudorandom_tester.py](https://github.com/oxsitso7/middle-square-method/blob/main/pseudorandom_tester.py),is a turtle graphics art of how beautiful randomisation might be.
